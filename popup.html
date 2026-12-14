@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { width: 280px; font-family: sans-serif; padding: 14px; background: #18181b; color: #fff; }
+    h2 { color: #f87171; margin: 0 0 10px 0; font-size: 18px; }
+    input[type="text"] { width: 92%; padding: 8px; border-radius: 6px; border: 1px solid #3f3f46; background: #27272a; color: #fff; margin-bottom: 10px; }
+    .modes { display: flex; gap: 4px; margin-bottom: 10px; }
+    .mode-btn { flex: 1; background: #27272a; color: #a1a1aa; border: 1px solid #3f3f46; padding: 5px; font-size: 11px; border-radius: 5px; cursor: pointer; }
+    .mode-btn.active { background: #f87171; color: #18181b; font-weight: bold; border-color: #f87171; }
+    .box { background: #27272a; padding: 10px; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    code { color: #fca5a5; font-weight: bold; font-size: 13px; word-break: break-all; }
+    .btn-main { background: #f87171; border: none; color: #18181b; font-weight: bold; padding: 7px 10px; border-radius: 6px; cursor: pointer; width: 100%; margin-bottom: 6px; }
+    .btn-main:hover { background: #ef4444; color: #fff; }
+    .btn-sec { background: #3f3f46; color: #fff; }
+    .btn-sec:hover { background: #52525b; }
+    .mail { font-size: 11px; color: #a1a1aa; margin-top: 6px; word-break: break-all; }
+  </style>
+</head>
+<body>
+  <h2>Anarico </h2>
+  <input type="text" id="baseName" placeholder="agrega un nombre" value="usuario">
+
+  <div class="modes">
+    <button class="mode-btn active" data-mode="normal">-A+</button>
+    <button class="mode-btn" data-mode="nosymbol">Sin +/-</button>
+    <button class="mode-btn" data-mode="short">Corto (A)</button>
+  </div>
+  
+  <div class="box">
+    <code id="resultUser">benjamin-A+94x2k</code>
+    <button id="rerollBtn" style="background:#f87171; border:none; border-radius:6px; padding:5px 8px; cursor:pointer;" title="Generar otro"></button>
+  </div>
+  
+  <button id="injectBtn" class="btn-main"> Meter en la web (EZ )</button>
+  <button id="copyBtn" class="btn-main btn-sec"> Copiar usuario</button>
+  <div class="mail" id="resultMail">benjamin-A+94x2k@AnaricoMail.com</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

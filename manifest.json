@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Anarico",
+  "version": "1.0",
+  "description": "Generador inteligente de usuarios y correos estilo Unicode (A+) para formularios.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "scripting"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
